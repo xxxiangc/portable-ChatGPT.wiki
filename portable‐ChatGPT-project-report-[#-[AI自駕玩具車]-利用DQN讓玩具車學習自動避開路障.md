@@ -17,13 +17,23 @@ DQN Image
 ![](https://private-user-images.githubusercontent.com/163724037/313537031-a73c9984-7f16-4b20-bb9d-d015a4224a51.jpg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTE2MTMwNDUsIm5iZiI6MTcxMTYxMjc0NSwicGF0aCI6Ii8xNjM3MjQwMzcvMzEzNTM3MDMxLWE3M2M5OTg0LTdmMTYtNGIyMC1iYjlkLWQwMTVhNDIyNGE1MS5qcGc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwMzI4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDMyOFQwNzU5MDVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05M2IyMmU4YThkZDI0MWJkZjcxYzFkYjc5YTI4NjJlZTNjM2ViOTM4NzhiZGUwODg0MzY4OTljN2FiYzQ5MjY0JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.DHAYsjGewWVPuk-ZziWeHJJtU4KmozJmQC-Pp57vHCo)
 Project Milestones
 1.Choose Development Board
+
 2.List Key Features
+
 3.Draw Functional Block Diagrams
+
 4.EVB & Tool exercise
+
 5.Key Features proof-of-concept
+
 6.Main Hardware Design
+
 7.Key Software Design
+
 8.Functional Verification
+
 9.System Integration & Testing
+
 10.Project Report & Summary
+
 [Portable ChatGPT project schedule.pdf](https://github.com/Kentchen808/portable-ChatGPT/files/14630429/Portable.ChatGPT.project.schedule.pdf)
